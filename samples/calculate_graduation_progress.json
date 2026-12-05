@@ -1,0 +1,84 @@
+{
+ "profile": {
+  "campus": "sinchon",
+  "college": "사회과학대학",
+  "major": "정치외교학과",
+  "admission_year": "2023"
+ },
+ "sources": [
+  {
+   "id": "rule2023",
+   "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+   "checked_on": "2026-12-01",
+   "title": "2023학번 졸업요건"
+  }
+ ],
+ "courses": [
+  {
+   "course_code": "POL1001",
+   "title": "정치학개론",
+   "credits": 3,
+   "status": "completed",
+   "categories": [
+    "major_core"
+   ]
+  },
+  {
+   "course_code": "POL2101",
+   "title": "비교정치론",
+   "credits": 3,
+   "status": "in_progress",
+   "categories": [
+    "major_core"
+   ]
+  },
+  {
+   "course_code": "YCA1001",
+   "title": "글쓰기",
+   "credits": 3,
+   "status": "completed",
+   "categories": [
+    "general"
+   ]
+  }
+ ],
+ "facts": {
+  "english_certified": false
+ },
+ "requirements": [
+  {
+   "id": "total",
+   "label": "졸업 학점",
+   "type": "total_credits",
+   "minimum": 126,
+   "source_id": "rule2023"
+  },
+  {
+   "id": "major",
+   "label": "전공 학점",
+   "type": "category_credits",
+   "category": "major_core",
+   "minimum": 48,
+   "source_id": "rule2023"
+  },
+  {
+   "id": "writing",
+   "label": "글쓰기 이수",
+   "type": "course_set",
+   "course_codes": [
+    "YCA1001"
+   ],
+   "minimum_count": 1,
+   "source_id": "rule2023"
+  },
+  {
+   "id": "english",
+   "label": "영어 인증",
+   "type": "fact",
+   "key": "english_certified",
+   "expected": true,
+   "source_id": "rule2023"
+  }
+ ],
+ "official_progress": []
+}

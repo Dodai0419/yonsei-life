@@ -1,0 +1,4 @@
+interface:
+  display_name: "연세 학생생활 도우미"
+  short_description: "공지부터 수강·셔틀·졸업·LearnUs까지 한 번에"
+  default_prompt: "Use $yonsei-student-life to 연세 포털에 연결하고 오늘 수업·마감·출결과 다음 할 일을 정리해 줘."

@@ -1,0 +1,26 @@
+{
+ "captured_at": "2026-12-05T09:00:00+09:00",
+ "records": [
+  {
+   "id": "a1",
+   "course_code": "POL2101",
+   "course_title": "비교정치론",
+   "class_date": "2026-11-28",
+   "status": "present"
+  },
+  {
+   "id": "a2",
+   "course_code": "POL2101",
+   "course_title": "비교정치론",
+   "class_date": "2026-12-03",
+   "status": "late"
+  },
+  {
+   "id": "a3",
+   "course_code": "YCA1001",
+   "course_title": "글쓰기",
+   "class_date": "2026-12-01",
+   "status": "absent"
+  }
+ ]
+}

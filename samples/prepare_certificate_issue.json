@@ -1,0 +1,9 @@
+{
+ "certificate_type": "enrollment",
+ "language": "ko",
+ "copies": 1,
+ "purpose": "제출용",
+ "output": "pdf",
+ "login_state": "connected",
+ "platform": "windows"
+}

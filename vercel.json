@@ -1,0 +1,4 @@
+{
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index.py?_p=$1" }],
+  "functions": { "api/index.py": { "includeFiles": "{yl,skill,samples}/**", "maxDuration": 60 } }
+}

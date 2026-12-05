@@ -1,0 +1,13 @@
+{
+ "applicant_type": "student",
+ "organizer": "정치외교학과 스터디",
+ "contact": "010-0000-0000",
+ "date": "2026-12-10",
+ "start": "18:00",
+ "end": "20:00",
+ "headcount": 12,
+ "purpose": "학회 스터디",
+ "equipment": [
+  "빔프로젝터"
+ ]
+}

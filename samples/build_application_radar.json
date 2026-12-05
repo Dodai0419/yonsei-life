@@ -1,0 +1,18 @@
+{
+ "now": "2026-12-05T09:00:00+09:00",
+ "applications": [
+  {
+   "name": "복수전공 신청",
+   "category": "major",
+   "opens_at": "2026-12-08T09:00:00+09:00",
+   "closes_at": "2026-12-12T17:00:00+09:00",
+   "status": "not_started",
+   "eligible": true,
+   "missing_items": [
+    "학업계획서"
+   ],
+   "source": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+   "next_action": "학업계획서 작성"
+  }
+ ]
+}

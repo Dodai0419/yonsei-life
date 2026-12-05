@@ -1,0 +1,33 @@
+{
+ "captured_at": "2026-12-05T09:00:00+09:00",
+ "term": "2026-1",
+ "displayed_gpa": 3.82,
+ "grades": [
+  {
+   "id": "g1",
+   "course_code": "POL1001",
+   "title": "정치학개론",
+   "credits": 3,
+   "grade": "A+",
+   "grade_points": 4.3,
+   "included_in_gpa": true
+  },
+  {
+   "id": "g2",
+   "course_code": "YCA1002",
+   "title": "채플",
+   "credits": 0.5,
+   "grade": "P",
+   "included_in_gpa": false
+  },
+  {
+   "id": "g3",
+   "course_code": "ECO2001",
+   "title": "미시경제학",
+   "credits": 3,
+   "grade": "B+",
+   "grade_points": 3.3,
+   "included_in_gpa": true
+  }
+ ]
+}

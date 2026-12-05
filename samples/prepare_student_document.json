@@ -1,0 +1,6 @@
+{
+ "document_type": "tuition_payment",
+ "language": "ko",
+ "purpose": "연말정산",
+ "output_format": "pdf"
+}

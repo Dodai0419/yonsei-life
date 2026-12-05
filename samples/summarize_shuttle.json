@@ -1,0 +1,26 @@
+{
+ "filters": {
+  "date": "2026-12-08",
+  "depart_after": "07:00",
+  "depart_before": "10:00",
+  "minimum_remaining_seats": 1
+ },
+ "options": [
+  {
+   "trip_id": "T1",
+   "origin": "신촌",
+   "destination": "국제캠퍼스",
+   "date": "2026-12-08",
+   "departure_time": "07:30",
+   "remaining_seats": 5
+  },
+  {
+   "trip_id": "T2",
+   "origin": "신촌",
+   "destination": "국제캠퍼스",
+   "date": "2026-12-08",
+   "departure_time": "08:30",
+   "remaining_seats": 0
+  }
+ ]
+}

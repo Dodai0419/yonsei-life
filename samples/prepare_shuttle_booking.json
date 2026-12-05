@@ -1,0 +1,24 @@
+{
+ "query": {
+  "origin": "신촌",
+  "destination": "국제캠퍼스",
+  "date": "2026-12-08",
+  "depart_after": "07:00",
+  "depart_before": "10:00",
+  "preferred_time": "07:30"
+ },
+ "trips": [
+  {
+   "departure_time": "07:30",
+   "arrival_time": "08:40",
+   "remaining_seats": 5,
+   "reservation_allowed": true,
+   "waitlist_allowed": false,
+   "bus_name": "1호차",
+   "route": "신촌→국제",
+   "date": "2026-12-08",
+   "areaDivCd": "신촌",
+   "busCd": "B01"
+  }
+ ]
+}

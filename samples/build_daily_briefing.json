@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "title": "비교정치론 (연희관 201)",
+   "category": "class",
+   "due_at": "2026-12-05T10:30:00+09:00",
+   "source": "학사정보시스템",
+   "status": "scheduled"
+  },
+  {
+   "title": "글쓰기 과제 3",
+   "category": "deadline",
+   "due_at": "2026-12-05T23:59:00+09:00",
+   "source": "LearnUs",
+   "status": "open"
+  },
+  {
+   "title": "세아해암장학생 추천 마감",
+   "category": "notice",
+   "due_at": "2026-12-06T18:00:00+09:00",
+   "source": "연세대 공지",
+   "status": "open"
+  }
+ ]
+}

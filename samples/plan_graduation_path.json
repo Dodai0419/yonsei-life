@@ -1,0 +1,140 @@
+{
+ "progress": {
+  "advisory_only": true,
+  "all_requirements_satisfied": false,
+  "complete": true,
+  "next_action": "plan-remaining-requirements",
+  "official_audit": false,
+  "official_caveat": "Underwood credit progress can omit or incompletely reflect special department requirements; use it as an advisory snapshot and confirm with the department.",
+  "official_progress_snapshot": [],
+  "official_progress_total_remaining": 0,
+  "official_self_diagnosis_triggered": false,
+  "profile": {
+   "admission_year": "2023",
+   "campus": "sinchon",
+   "college": "사회과학대학",
+   "major": "정치외교학과"
+  },
+  "requirements": [
+   {
+    "completed": 6.0,
+    "id": "total",
+    "in_progress": 3.0,
+    "label": "졸업 학점",
+    "minimum": 126.0,
+    "projected_remaining": 117.0,
+    "remaining": 120.0,
+    "satisfied": false,
+    "source_id": "rule2023",
+    "source_verified": true,
+    "type": "total_credits"
+   },
+   {
+    "allow_overlap": true,
+    "category": "major_core",
+    "completed": 3.0,
+    "id": "major",
+    "in_progress": 3.0,
+    "label": "전공 학점",
+    "matched_completed_courses": [
+     "POL1001"
+    ],
+    "minimum": 48.0,
+    "projected_remaining": 42.0,
+    "remaining": 45.0,
+    "satisfied": false,
+    "source_id": "rule2023",
+    "source_verified": true,
+    "type": "category_credits"
+   },
+   {
+    "completed_count": 1,
+    "completed_courses": [
+     "YCA1001"
+    ],
+    "course_codes": [
+     "YCA1001"
+    ],
+    "id": "writing",
+    "in_progress_count": 0,
+    "in_progress_courses": [],
+    "label": "글쓰기 이수",
+    "minimum_count": 1,
+    "missing_courses": [],
+    "projected_remaining_count": 0,
+    "remaining_count": 0,
+    "satisfied": true,
+    "source_id": "rule2023",
+    "source_verified": true,
+    "type": "course_set"
+   },
+   {
+    "actual": false,
+    "expected": true,
+    "id": "english",
+    "key": "english_certified",
+    "known": true,
+    "label": "영어 인증",
+    "satisfied": false,
+    "source_id": "rule2023",
+    "source_verified": true,
+    "type": "fact"
+   }
+  ],
+  "schema": "yonsei-graduation-progress/v1",
+  "sources": [
+   {
+    "checked_on": "2026-12-01",
+    "id": "rule2023",
+    "title": "2023학번 졸업요건",
+    "url": "https://www.yonsei.ac.kr/sc/376/subview.do"
+   }
+  ],
+  "unknowns": []
+ },
+ "terms": [
+  "2027-1",
+  "2027-2"
+ ],
+ "max_credits_per_term": 18,
+ "completed_course_codes": [
+  "POL1001",
+  "YCA1001"
+ ],
+ "courses": [
+  {
+   "course_code": "POL3101",
+   "title": "국제정치경제",
+   "credits": 3,
+   "requirement_ids": [
+    "major",
+    "total"
+   ],
+   "prerequisites": [
+    "POL2101"
+   ],
+   "priority": 4
+  },
+  {
+   "course_code": "POL2101",
+   "title": "비교정치론",
+   "credits": 3,
+   "requirement_ids": [
+    "major",
+    "total"
+   ]
+  },
+  {
+   "course_code": "POL3201",
+   "title": "정치사상",
+   "credits": 3,
+   "requirement_ids": [
+    "major",
+    "total"
+   ],
+   "offered_terms": [
+    "2027-2"
+   ]
+  }
+ ]
+}

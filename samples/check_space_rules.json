@@ -1,0 +1,9 @@
+{
+ "applicant_type": "student",
+ "requested_on": "2026-12-05T09:00:00+09:00",
+ "date": "2026-12-10",
+ "start": "18:00",
+ "end": "20:00",
+ "bookings_in_same_7_day_window": 0,
+ "restricted_period": false
+}

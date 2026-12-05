@@ -1,0 +1,18 @@
+{
+ "captured_at": "2026-12-05T09:00:00+09:00",
+ "records": [
+  {
+   "id": "a3",
+   "course_code": "YCA1001",
+   "course_title": "글쓰기",
+   "class_date": "2026-12-01",
+   "status": "absent",
+   "user_disputed": true,
+   "expected_status": "present",
+   "reason": "수업에 출석했고 전자출결 앱 오류가 있었음",
+   "evidence": [
+    "강의실 사진(10:31)"
+   ]
+  }
+ ]
+}

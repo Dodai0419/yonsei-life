@@ -1,0 +1,46 @@
+{
+ "total_mileage": 72,
+ "courses": [
+  {
+   "course_id": "POL2101-01",
+   "course_code": "POL2101",
+   "title": "비교정치론",
+   "credits": 3,
+   "capacity": 40,
+   "applicants": 62,
+   "past_cutoff": 24,
+   "mileage_cap": 36,
+   "importance": 5,
+   "required_for_graduation": true,
+   "alternatives": [],
+   "history_as_of": "2026-1"
+  },
+  {
+   "course_id": "ECO1001-02",
+   "course_code": "ECO1001",
+   "title": "경제학입문",
+   "credits": 3,
+   "capacity": 80,
+   "applicants": 70,
+   "importance": 3,
+   "required_for_graduation": false,
+   "alternatives": [
+    "ECO1001-01"
+   ]
+  },
+  {
+   "course_id": "STA1001-01",
+   "course_code": "STA1001",
+   "title": "통계학입문",
+   "credits": 3,
+   "capacity": 60,
+   "applicants": 90,
+   "past_cutoff": 18,
+   "importance": 4,
+   "required_for_graduation": false,
+   "alternatives": [],
+   "history_as_of": "2026-1"
+  }
+ ],
+ "underwood_history": []
+}

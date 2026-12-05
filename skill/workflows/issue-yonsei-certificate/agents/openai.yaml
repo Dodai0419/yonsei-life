@@ -1,0 +1,4 @@
+interface:
+  display_name: "연세 증명서 발급"
+  short_description: "처음 한 번 확인하고 증명서 PDF 발급까지 진행"
+  default_prompt: "Use $issue-yonsei-certificate to 필요한 선택과 로그인을 처음에 한 번 확인하고 Codex Computer Use로 연세 증명서 PDF 발급까지 진행해 줘."

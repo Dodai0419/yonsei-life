@@ -1,0 +1,38 @@
+{
+ "query": {
+  "date": "2026-12-10",
+  "start": "18:00",
+  "end": "20:00",
+  "minimum_capacity": 10,
+  "required_equipment": [
+   "빔프로젝터"
+  ]
+ },
+ "spaces": [
+  {
+   "id": "S1",
+   "name": "세미나실 A",
+   "building": "학생회관",
+   "date": "2026-12-10",
+   "available_start": "17:00",
+   "available_end": "22:00",
+   "capacity": 20,
+   "equipment": [
+    "빔프로젝터",
+    "화이트보드"
+   ],
+   "available": true
+  },
+  {
+   "id": "S2",
+   "name": "스터디룸 3",
+   "building": "중앙도서관",
+   "date": "2026-12-10",
+   "available_start": "18:00",
+   "available_end": "19:00",
+   "capacity": 6,
+   "equipment": [],
+   "available": true
+  }
+ ]
+}

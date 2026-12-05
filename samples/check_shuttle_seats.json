@@ -1,0 +1,10 @@
+{
+ "trip": {
+  "trip_id": "T1",
+  "departure_time": "07:30",
+  "remaining_seats": 5,
+  "reservation_allowed": true,
+  "waitlist_allowed": false,
+  "observed_at": "2026-12-05T09:00:00+09:00"
+ }
+}

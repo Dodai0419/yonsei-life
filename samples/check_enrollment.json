@@ -1,0 +1,13 @@
+{
+ "captured_at": "2026-12-05T09:00:00+09:00",
+ "term": "2026-2",
+ "enrollment": {
+  "status": "재학",
+  "registered_for_term": true,
+  "program": "학부",
+  "college": "사회과학대학",
+  "major": "정치외교학과",
+  "year_level": 3,
+  "expected_graduation": "2028-02"
+ }
+}

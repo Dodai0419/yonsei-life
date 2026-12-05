@@ -1,0 +1,96 @@
+{
+ "courses": [
+  {
+   "id": "YCA1001-01",
+   "course_code": "YCA1001",
+   "title": "글쓰기",
+   "credits": 3,
+   "meetings": [
+    {
+     "day": "mon",
+     "start": "10:30",
+     "end": "11:45",
+     "campus": "sinchon",
+     "location": "위당관 101"
+    },
+    {
+     "day": "wed",
+     "start": "10:30",
+     "end": "11:45",
+     "campus": "sinchon",
+     "location": "위당관 101"
+    }
+   ]
+  },
+  {
+   "id": "POL2101-01",
+   "course_code": "POL2101",
+   "title": "비교정치론",
+   "credits": 3,
+   "meetings": [
+    {
+     "day": "tue",
+     "start": "10:30",
+     "end": "11:45",
+     "campus": "sinchon",
+     "location": "위당관 101"
+    },
+    {
+     "day": "thu",
+     "start": "10:30",
+     "end": "11:45",
+     "campus": "sinchon",
+     "location": "위당관 101"
+    }
+   ]
+  },
+  {
+   "id": "ECO1001-02",
+   "course_code": "ECO1001",
+   "title": "경제학입문",
+   "credits": 3,
+   "meetings": [
+    {
+     "day": "fri",
+     "start": "09:00",
+     "end": "11:45",
+     "campus": "sinchon",
+     "location": "위당관 101"
+    }
+   ]
+  },
+  {
+   "id": "STA1001-01",
+   "course_code": "STA1001",
+   "title": "통계학입문",
+   "credits": 3,
+   "meetings": [
+    {
+     "day": "tue",
+     "start": "15:00",
+     "end": "16:15",
+     "campus": "sinchon",
+     "location": "위당관 101"
+    },
+    {
+     "day": "thu",
+     "start": "15:00",
+     "end": "16:15",
+     "campus": "sinchon",
+     "location": "위당관 101"
+    }
+   ]
+  }
+ ],
+ "constraints": {
+  "min_credits": 12,
+  "max_credits": 18,
+  "days_off": [
+   "fri"
+  ],
+  "earliest_start": "09:00",
+  "required_course_codes": [
+   "YCA1001"
+  ]
+ }
+}

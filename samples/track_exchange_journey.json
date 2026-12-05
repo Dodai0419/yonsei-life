@@ -1,0 +1,28 @@
+{
+ "route": "교환학생(2027-2)",
+ "stages": [
+  {
+   "stage": "yonsei_application",
+   "status": "done",
+   "source": "국제처 공지"
+  },
+  {
+   "stage": "nomination",
+   "status": "in_progress",
+   "deadline": "2027-01-15T17:00:00+09:00",
+   "owner": "국제처",
+   "missing_documents": [],
+   "source": "국제처 공지"
+  },
+  {
+   "stage": "host_application",
+   "status": "not_started",
+   "deadline": "2027-03-01T17:00:00+09:00",
+   "owner": "학생",
+   "missing_documents": [
+    "여권 사본"
+   ],
+   "source": "상대교 안내"
+  }
+ ]
+}

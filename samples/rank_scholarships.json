@@ -1,0 +1,33 @@
+{
+ "now": "2026-12-05T09:00:00+09:00",
+ "scholarships": [
+  {
+   "name": "연세 성적우수장학",
+   "eligible": true,
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "benefit": "등록금 50%",
+   "amount": 3000000,
+   "required_documents": [
+    "신청서"
+   ],
+   "missing_documents": [],
+   "application_status": "not_started",
+   "source": "https://www.yonsei.ac.kr/sc/292/subview.do"
+  },
+  {
+   "name": "외부 재단 장학",
+   "eligible": "unknown",
+   "deadline": "2026-12-06T18:00:00+09:00",
+   "benefit": "200만원",
+   "required_documents": [
+    "추천서",
+    "성적증명서"
+   ],
+   "missing_documents": [
+    "추천서"
+   ],
+   "application_status": "not_started",
+   "source": "https://www.yonsei.ac.kr/sc/58/subview.do"
+  }
+ ]
+}
