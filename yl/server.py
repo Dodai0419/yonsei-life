@@ -14,7 +14,7 @@ from datetime import datetime, timedelta
 from http.server import BaseHTTPRequestHandler
 from zoneinfo import ZoneInfo
 
-from . import browser, extract, store, tools
+from . import actions, browser, extract, store, tools
 
 PUBLIC = os.environ.get("YL_PUBLIC") == "1" or bool(os.environ.get("VERCEL"))
 STATIC = tools.ROOT / "public"
@@ -211,7 +211,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json(handler(parts[1:], q))
         except ApiError as e:
             self.send_json({"error": str(e)}, e.status)
-        except (tools.ToolError, browser.BrowserError, extract.ExtractError) as e:
+        except (tools.ToolError, browser.BrowserError, extract.ExtractError, actions.ActionError) as e:
             self.send_json({"error": str(e)}, 422)
         except Exception as e:
             traceback.print_exc()
@@ -312,3 +312,31 @@ class Handler(BaseHTTPRequestHandler):
         if name not in tools.TOOLS:
             raise ApiError("모르는 도구")
         return extract.extract(name, tools.TOOLS[name][3], tools.sample(name), b.get("text") or "", b.get("source"), now_seoul().isoformat(timespec="seconds"))
+
+    # --- real actions (PC app only) ---
+    def api_get_act(self, parts, q):
+        self.local_only()
+        if parts and parts[0] == "status" and len(parts) > 1:
+            return actions.job_status(parts[1])
+        if parts and parts[0] == "login":
+            return {"logged_in": browser.status()["running"] and browser.logged_in()}
+        raise ApiError("not found", 404)
+
+    def api_post_act(self, parts, q):
+        self.local_only()
+        b = self.body()
+        action = parts[0] if parts else ""
+        if action == "cert-prepare":
+            return actions.cert_prepare()
+        if action == "cert-issue":
+            return actions.cert_issue(b)
+        if action == "open":
+            return actions.open_service(b.get("name"))
+        if action == "native-stop":
+            return actions.native_stop()
+        if action == "native-start":
+            return actions.native_start()
+        if action == "open-pdf":
+            return actions.open_pdf(b.get("path") or "")
+        raise ApiError("not found", 404)
+

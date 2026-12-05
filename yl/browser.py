@@ -176,3 +176,41 @@ def capture(page_id=None, navigate=None):
     login_hint = any(w in data.get("text", "")[:3000] for w in ("비밀번호", "Password", "로그인")) and len(data.get("text", "")) < 3000
     return {"url": data["url"], "title": data.get("title", ""), "text": data.get("text", "")[:MAX_TEXT],
             "html": data.get("html", "")[:MAX_HTML], "maybe_login_page": login_hint}
+
+
+def _pages():
+    if not status()["running"]:
+        raise BrowserError("전용 브라우저가 열려 있지 않습니다. 먼저 '학교 계정 연결'에서 브라우저를 여세요.")
+    return [p for p in _json("/json") if p.get("type") == "page" and allowed(p.get("url", ""))]
+
+
+def _eval(page, expression):
+    ws = _WS(page["webSocketDebuggerUrl"])
+    try:
+        res = ws.call("Runtime.evaluate", {"expression": expression, "returnByValue": True, "awaitPromise": True})
+    finally:
+        ws.close()
+    return res.get("result", {}).get("value")
+
+
+def logged_in():
+    """True when any official tab shows a logout control (the portal only shows it after login)."""
+    for p in _pages():
+        try:
+            if _eval(p, "/로그아웃|Logout/i.test(document.body ? document.body.innerText : '')"):
+                return True
+        except (BrowserError, OSError):
+            continue
+    return False
+
+
+def click_portal_link(css_class):
+    """Click one of the portal's own service links (they are JavaScript links, so opening a URL directly skips the portal's SSO hand-off)."""
+    portal = next((p for p in _pages() if p["url"].startswith("https://portal.yonsei.ac.kr/")), None)
+    if not portal:
+        open_browser(PORTAL)
+        raise BrowserError("연세포털 탭을 열었습니다. 그 탭에서 로그인한 뒤 다시 누르세요.")
+    ok = _eval(portal, f"(() => {{ const a = document.querySelector('a.{css_class}'); if (!a) return false; a.click(); return true; }})()")
+    if not ok:
+        raise BrowserError("포털 화면에서 해당 메뉴를 찾지 못했습니다. 포털 첫 화면으로 돌아가 다시 누르세요.")
+    return True

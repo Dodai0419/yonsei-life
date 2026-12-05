@@ -10,7 +10,7 @@ from http.server import ThreadingHTTPServer
 from pathlib import Path
 
 os.environ["YL_HOME"] = tempfile.mkdtemp(prefix="yl-test-")  # never touch the real ~/.yonsei-life
-from yl import extract, server, store, tools  # noqa: E402
+from yl import actions, extract, server, store, tools  # noqa: E402
 
 EXTRA = {"prepare_certificate_issue": ["--platform", "windows"], "build_daily_briefing": ["--now", "2026-12-05T09:00:00+09:00"]}
 
@@ -70,6 +70,25 @@ class Extract(unittest.TestCase):
 
     def test_strip_nulls(self):
         self.assertEqual(extract.strip_nulls({"a": None, "b": [1, None, {"c": None}]}), {"b": [1, {}]})
+
+
+class Actions(unittest.TestCase):
+    def test_cert_request_is_built_from_choices_only(self):
+        r = actions.cert_request({"certificate_type": "transcript", "language": "en", "include_conversion": True, "copies": 9})
+        self.assertEqual(r, {"certificate_type": "transcript", "language": "en", "copies": 1, "output": "pdf", "login_state": "connected",
+                             "include_rank": False, "include_conversion": True, "conversion_scale": "4.5"})
+        self.assertNotIn("include_rank", actions.cert_request({"certificate_type": "enrollment"}))
+        with self.assertRaises(actions.ActionError):
+            actions.cert_request({"certificate_type": "forged"})
+
+    def test_cert_request_passes_the_skill_validator(self):
+        r = tools.run("prepare_certificate_issue", actions.cert_request({"certificate_type": "enrollment"}), ["--platform", "windows"])
+        self.assertNotIn("error", r)
+
+    def test_open_pdf_only_inside_output_folder(self):
+        for bad in (__file__, str(actions.OUT_DIR / ".." / "x.pdf"), "C:/Windows/notepad.exe"):
+            with self.assertRaises(actions.ActionError):
+                actions.open_pdf(bad)
 
 
 class Today(unittest.TestCase):
@@ -132,6 +151,8 @@ class Http(unittest.TestCase):
         code, d = self.call("run/check_space_rules", {"input": tools.sample("check_space_rules"), "save": True})
         self.assertEqual(code, 200)
         self.assertIsNone(store.get("check_space_rules"))  # public mode never stores
+        self.assertEqual(self.call("act/cert-prepare", {})[0], 403)
+        self.assertEqual(self.call("act/open", {"name": "space"})[0], 403)
         meta = self.call("meta")[1]
         self.assertTrue(all(t["public"] for t in meta["tools"]))
         self.assertFalse(meta["ai"])

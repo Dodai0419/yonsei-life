@@ -4,3 +4,7 @@ __pycache__/
 *.md
 .env*
 .vercel/
+build/
+dist/
+*.spec
+build_exe.py

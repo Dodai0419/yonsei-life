@@ -70,10 +70,14 @@ def sample(name):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
+# The packaged .exe runs a skill script when given its path (see app.py), so the same command works frozen or not.
+PY = [sys.executable] if getattr(sys, "frozen", False) else [sys.executable, "-X", "utf8"]
+ENV = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
+
+
 def _run(args):
-    env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
     try:
-        p = subprocess.run([sys.executable, "-X", "utf8", *args], capture_output=True, text=True, encoding="utf-8", timeout=TIMEOUT, env=env)
+        p = subprocess.run([*PY, *args], capture_output=True, text=True, encoding="utf-8", timeout=TIMEOUT, env=ENV)
     except subprocess.TimeoutExpired:
         raise ToolError("도구가 30초 안에 끝나지 않았습니다.")
     out = p.stdout.strip()
